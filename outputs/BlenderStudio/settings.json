@@ -1,0 +1,28 @@
+{
+  "blender": "",
+  "threads": 6,
+  "ram_reserve_mib": 2048,
+  "commit_reserve_mib": 3072,
+  "gpu_reserve_mib": 1536,
+  "disk_reserve_gib": 20,
+  "emergency_ram_mib": 1152,
+  "emergency_gpu_mib": 512,
+  "preview_limit": 3,
+  "timeout_seconds": 300,
+  "warn": {
+    "objects": 6000,
+    "unique_triangles": 2000000,
+    "expanded_triangles": 6000000,
+    "texture_edge": 4096,
+    "texture_mib": 1024,
+    "blend_mib": 256,
+    "particle_paths": 50000,
+    "growth_ratio": 1.35
+  },
+  "presets": {
+    "layout": {"engine": "BLENDER_WORKBENCH", "width": 800, "samples": 1, "device": "DISPLAY"},
+    "light": {"engine": "BLENDER_EEVEE", "width": 960, "samples": 16, "device": "DISPLAY"},
+    "proof": {"engine": "CYCLES", "width": 960, "samples": 32, "device": "OPTIX"},
+    "cpu": {"engine": "CYCLES", "width": 640, "samples": 8, "device": "CPU"}
+  }
+}
